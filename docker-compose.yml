@@ -5,7 +5,7 @@ services:
     ports:
       - "5100:5100"
     volumes:
-      - ./data:/app/data
+      - /home/deploy/ck_data:/app/data
     restart: unless-stopped
 
   webui:
@@ -14,7 +14,7 @@ services:
     ports:
       - "5000:5000"
     volumes:
-      - ./data:/app/data
+      - /home/deploy/ck_data:/app/data
     depends_on:
       - mcp-server
     restart: unless-stopped
